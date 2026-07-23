@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+*.db
+*.db-journal
+coverage/
+
+node_modules/
+.env
+*.db
+*.db-shm
+*.db-wal
+dist/
+coverage/
+

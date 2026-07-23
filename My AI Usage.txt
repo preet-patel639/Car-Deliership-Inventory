@@ -1,0 +1,5 @@
+Use a Claude (Anthropic) AI use.
+
+
+**Tool:** Claude (Anthropic), used in an agentic coding environment with file system and terminal access (able to create files, run `npm install`, run tests, and start servers directly).
+
